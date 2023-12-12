@@ -7,8 +7,9 @@
 * Dr. Nergiz Ercil Cagiltay
 * Dr. Öğr. Üyesi Gül TOKDEMİR
 ## CONTENTS
-* [407 Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/blob/main/Work_Plan.xlsx)
-* [Literature Review](https://github.com/bahadirsanalmis/git_deneme/wiki/Litarature-Review) 
+* [407 Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/wiki/CENG-407-Work-Plan)
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/wiki/Literature-Review)
+* [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/wiki/Project-Web-Page) 
 * Software Requirement Specification
 * Sofware Design Description
 * 407 Project Report
