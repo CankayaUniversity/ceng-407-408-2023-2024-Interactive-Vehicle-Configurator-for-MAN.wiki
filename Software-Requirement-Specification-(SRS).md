@@ -44,7 +44,7 @@
 >    * 4.8 Extensibility Requirements
 
 ------------------
-# 1 Introduction
+# 1. Introduction
 > This Software Requirements Specification (SRS) document provides a detailed framework for the "Interactive Vehicle Configurator for MAN" project. It covers essential aspects of the configurator's functionality, the technology behind its development, and the specific usage restrictions within the SRS context.
 > The configurator is designed to revolutionize the way customers and dealers interact with MAN's offerings, particularly in selecting KSWs or customer-specific requests. It allows users to access in-depth information about bus types and models, enabling them to visualize their selections with enhanced clarity. The configurator's visual aids offer a unique opportunity for customers to view and refine their vehicle choices in real-time before placing an order, thereby streamlining the decision-making process and enhancing overall user experience.
 ## 1.2 Scope
