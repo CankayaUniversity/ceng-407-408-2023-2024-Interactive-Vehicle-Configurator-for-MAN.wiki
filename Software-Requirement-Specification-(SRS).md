@@ -58,7 +58,7 @@ Gatung | Area or Components of the vehicle.
 SRS | Software Requirements Specifications
 User interface (UI) | The component of a software application that the user can see and interact with.
 ------------------
-## 2.General Description
+# 2.General Description
 > The aim of this project is to enable customers to order the vehicles they want with the help of an easy-to-use configurator instead of free text. Thanks to this configurator, customers will be able to see the vehicles they want before placing an order. Currently, in order to make a special request for the vehicle of their choice from the eCON system, customers have to leave a message in the free text section, which can be very complicated to understand. With this project, MAN will be saved from this complex system.
 ## 2.1 Product Perspective
 > This vehicle configurator is a cutting-edge tool, revolutionizing and simplifying the ordering process for customers. Acting as a dynamic interface with the eCON system, it seamlessly integrates into the existing ecosystem, enhancing efficiency and user experience. Rather than replacing, it complements the current framework, ensuring compatibility while introducing a user-centric design. Emphasizing collaborative integration, the configurator is positioned as a pivotal component in the evolution of MAN's vehicle ordering infrastructure, contributing to the broader automotive procurement system.
