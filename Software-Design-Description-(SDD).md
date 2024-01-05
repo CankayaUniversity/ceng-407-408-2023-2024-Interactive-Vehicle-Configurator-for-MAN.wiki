@@ -905,3 +905,11 @@ Name | Text | - | 50 | Name   of custom option. | Red
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/beb8b605-9744-425b-a82a-6b8cda1d08b4)
 ## 5.4. KSW Entry System
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/9fdb7617-e4a3-40db-8876-9cfafc42c015)
+## 5.6. Customer Page
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/f8a6eddb-23f1-4d21-99f1-8c9ea39027b7)
+
+## 5.7. Admin Page
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/d6ea0cf4-3696-4de1-9fb2-0b45e9fb52af)
+
+## 5.8. Super-Admin Page
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/573d344a-aedf-47c2-bb34-0b8bd4395795)
