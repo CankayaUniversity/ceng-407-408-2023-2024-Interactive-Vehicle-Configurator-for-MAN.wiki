@@ -49,17 +49,75 @@ As users ourselves, we recognize the challenges faced by customers and dealers i
 > * **Error Reduction:** Errors and miscommunications throughout the ordering process are less likely when there is visual representation and guided customization.
 > * **Efficient Order Processing:** Simplifies and improves the efficiency and user-friendliness of the car ordering process.
 
-3. System Architecture 
-3.1. Design Approach 
-3.1.1. Activity Diagram
-3.1.1.1. Select Custom Part
+# 3. System Architecture 
+## 3.1. Design Approach 
+### 3.1.1. Activity Diagram
+#### 3.1.1.1. Select Custom Part
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/b879f043-4dd9-486f-aab0-3eca2ed86f44)
-3.1.1.2. Delete Custom Part
+#### 3.1.1.2. Delete Custom Part
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/bf72f6f7-1fce-4a14-885e-200b5b3c9b45)
-3.1.1.3. Update Custom Part
+#### 3.1.1.3. Update Custom Part
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/1654f80c-51ce-485b-b5a3-1a35919dd92d)
-3.1.1.4. Add Custom Part
+#### 3.1.1.4. Add Custom Part
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/b63f0030-3a16-4a98-95b6-a35c54a23141)
-3.1.1.5. Approve Changes
+#### 3.1.1.5. Approve Changes
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/56a4805e-7490-4c5f-9396-0e7f62a17fb8)
 
+### 3.1.2. Data Flow Diagram
+#### 3.1.2.1. Level-0
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/ddac13fa-53a5-4a2e-b3f9-1070c52b1385)
+#### 3.1.2.2. Level-1
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/2ed4458b-7887-4caa-98f8-8a98b68db43e)
+#### 3.1.2.3. Level-2 (Customer)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/0041082c-c391-4e11-9596-28d6e95dd0c3)
+#### 3.1.2.4. Level-2 (Admin)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/b61041b0-4b48-4624-9d37-7a9f7bf5245a)
+#### 3.1.2.5. Level-2 (Super-Admin)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/4b2678d0-c497-4f1f-8d5f-dc36d168090a)
+
+### 3.2. Decomposition Description
+> * **Main Modules and Subsystems:**
+> * **User Interface Module:** Manages the presentation layer, allowing users to interact with the configurator.
+> * **Configuration Engine:** Responsible for processing user inputs and generating customized vehicle configurations.
+> * **Integration Module:** Ensures seamless communication between the configurator and eCON.
+
+> * **Component and Module Relationships:**
+> 1. The User Interface Module interacts with the Configuration Engine to relay user selections.
+> 2. The Configuration Engine communicates with the Integration Module to update eCON with the finalized configurations.
+> 3. Data flows from the User Interface Module to the Configuration Engine and vice versa.
+
+> * **Functions and Responsibilities:**
+> * **User Interface Module:** Manages user inputs, displays visual aids, and ensures an intuitive user experience.
+> * **Configuration Engine:** Processes user selections, validates inputs, and generates comprehensive vehicle configurations.
+> * **Integration Module:** Facilitates smooth communication between the configurator and eCON.
+> * **System Hierarchy:**
+> *  The User Interface Module is at the top level, interacting with the Configuration Engine and Integration Module.
+> *  The Configuration Engine orchestrates the customization process and communicates with the Integration Module.
+> * The Integration Module ensures the configurator seamlessly integrates with MAN's existing systems.
+> * **Dependencies and Boundaries:**
+> * The User Interface Module depends on the Configuration Engine for receiving and processing user inputs.
+> * The Configuration Engine relies on the Integration Module to update MAN's systems with the finalized configurations.
+> * Each module has well-defined boundaries, with clear responsibilities and interactions.
+> * **Technologies and Tools Used:**
+> * **User Interface Module:** Developed using modern web technologies (HTML, CSS, JavaScript).
+> * **Configuration Engine:** Utilizes backend technologies such as Python for processing and validating user inputs.
+> * **Integration Module:** Implements RESTful APIs for seamless communication with MAN's existing systems.
+
+
+
+
+### 3.3. Design Rationale
+> 1. **User-Centric Approach:**
+Prioritizing a user-centric design ensures that the Interactive Vehicle Configurator is intuitive, engaging, and caters to the needs of both customers and dealers. This approach aligns with the overarching goal of enhancing the overall user experience.
+> 2. **Visual Representation for Enhanced Decision-Making:**
+> Incorporating visual aids in the configurator allows users to see and refine their vehicle choices in real-time. This design choice aims to streamline the decision-making process, reducing ambiguity and improving user confidence in their selections.
+> 3. **Seamless Integration with Existing Systems:**
+> The decision to seamlessly integrate the configurator with MAN's existing systems ensures a smooth transition and operation. This approach minimizes disruption to current workflows and optimizes the configurator's compatibility with the broader automotive procurement system.
+> 4. **Streamlining Communication:**
+> By replacing free-text requests with an interactive platform, the design minimizes the complexity associated with vehicle customization. Clear visual representations and customizable options contribute to effective communication between customers and MAN, reducing the likelihood of errors and misunderstandings.
+> 5. **Customization Flexibility:**
+> Allowing users to customize their vehicles according to their specific needs and preferences adds a layer of personalization. This design choice recognizes the diverse requirements of customers and contributes to a more tailored and satisfying user experience.
+> 6. **Hierarchical System Design:**
+> The hierarchical organization of modules and subsystems enhances the clarity of the system architecture. This design choice facilitates ease of understanding, maintenance, and scalability, contributing to a robust and flexible system.
+> 7. **Secure and Scalable Architecture:**
+> Prioritizing security measures and scalability in the system architecture ensures that the Interactive Vehicle Configurator can handle potential growth in user base and maintain data integrity. This design choice lays the foundation for a reliable and future-proof solution.
