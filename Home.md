@@ -11,6 +11,6 @@
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/wiki/Literature-Review)
 * [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/wiki/Project-Web-Page) 
 * [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/wiki/Software-Requirement-Specification-(SRS))
-* Sofware Design Description
-* 407 Project Report
+* [Sofware Design Description](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/wiki/Software-Design-Description-(SDD))
+* [407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/wiki/CENG-407-Project-Report)
 * 407 Project Presentation
