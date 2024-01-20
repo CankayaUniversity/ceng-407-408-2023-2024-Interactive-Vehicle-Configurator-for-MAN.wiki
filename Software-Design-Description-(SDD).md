@@ -1,3 +1,43 @@
+# CONTENTS
+> 1. Introduction
+>    * 1.1. Purpose
+>    * 1.2. Scope	
+>    * 1.3. Definitions And Acronyms, Abbreviations
+>    * 1.4. Motivation
+> 2. System Overview	
+>    * 2.1. Functionality
+>    * 2.2. Target Users
+>    * 2.3 Compatibility and Accessibility of Systems	
+>    * 2.4 Integration and Data Management
+>    * 2.5 Advancements over eCON
+> 3. System Architecture
+>    * 3.1. Design Approach 
+> 	   * 3.1.1. Activity Diagram
+> 	   * 3.1.2. Data Flow Diagram
+>    * 3.2. Decomposition Description
+>    * 3.3. Design Rationale
+> 4. Data Design
+>    * 4.1. Entity Relationship Diagram
+>    * 4.2. Data Dictionary
+> 5. User Interface Design
+>    * 5.1. Login to the Econ System
+>    * 5.2. Econ System
+>    * 5.3. Current KSW System (Free-Text)
+>    * 5.4. KSW Entry System
+>    * 5.5. Admin and Super-Admin Login Page
+>    * 5.6. Customer Page
+>    * 5.7. Admin Page
+>    * 5.8. Super-Admin Page
+
+
+
+
+
+
+
+
+
+
 # 1. Introduction
 ## 1.1. Purpose
 > The primary purpose of this SDD is to provide a detailed blueprint for the development team, elucidating the design considerations, architectural decisions, and technical specifications necessary for the successful implementation of the Interactive Vehicle Configurator. It aims to bridge the gap between the high-level requirements outlined in the SRS and the practical design aspects, ensuring a coherent and effective development process.
@@ -898,18 +938,26 @@ Name | Text | - | 50 | Name   of custom option. | Red
 
 # 5. User Interface Design
 ## 5.1. Login to the Econ System
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/f6d592c7-9637-4f15-9f8b-03bb55dff0e3)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/f5f3fd9a-91dd-4765-8e4b-330732c89339)
+
 ## 5.2. Econ System
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/5a86cd8d-4cee-42fd-9e90-b259bb8faa60)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/f19b9f03-de41-4ad4-816b-171e2a52e000)
+
 ## 5.3. Current KSW System (Free-Text)
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/beb8b605-9744-425b-a82a-6b8cda1d08b4)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/35605004-31bd-4096-9296-194bed908396)
+
 ## 5.4. KSW Entry System
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/9fdb7617-e4a3-40db-8876-9cfafc42c015)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/baf171af-6b69-423f-870c-25d3228f4012)
+
+## 5.5. Admin and Super-Admin Login Page
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/68f1db03-04ef-4910-91e5-3386d381e9db)
+
 ## 5.6. Customer Page
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/f8a6eddb-23f1-4d21-99f1-8c9ea39027b7)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/2df366e0-b8e3-404b-ab3a-02bdba5945e5)
 
 ## 5.7. Admin Page
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/d6ea0cf4-3696-4de1-9fb2-0b45e9fb52af)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/6b9dfd14-8c02-48c7-bbf5-b8a2e4b7d246)
 
 ## 5.8. Super-Admin Page
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/573d344a-aedf-47c2-bb34-0b8bd4395795)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/b3318ea3-5fe2-48e1-a01b-eb003481d926)
+
