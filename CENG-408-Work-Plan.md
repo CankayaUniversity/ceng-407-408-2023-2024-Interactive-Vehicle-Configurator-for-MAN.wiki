@@ -1,2 +1,2 @@
-## CENG 408 Work Plan
+CENG 408 Work Plan
 
