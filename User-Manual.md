@@ -7,8 +7,6 @@
 * **System Requirements**
 * **Accessing the Website**
 
-
-
 **3.	Custom Configuring Your Bus**
 **4.	Admin Actions**
 
@@ -18,8 +16,8 @@
 Welcome to the Interactive Vehicle Configurator! This application enables you to design and customize buses to suit your specific needs and preferences. Our tool offers a wide range of customization options.
 
 ****2.	Getting Started:****
-**System Requirements**
-•	Web Browser:  Latest version of Chrome, Firefox, Safari, or Edge
+* **System Requirements**
+* * 	Web Browser:  Latest version of Chrome, Firefox, Safari, or Edge
 •	Internet Connection: Required for accessing the website.
 
 **Accessing the Website:**
