@@ -17,8 +17,8 @@ Welcome to the Interactive Vehicle Configurator! This application enables you to
 
 ****2.	Getting Started:****
 * **System Requirements**
-* * 	Web Browser:  Latest version of Chrome, Firefox, Safari, or Edge
-•	Internet Connection: Required for accessing the website.
+* Web Browser:  Latest version of Chrome, Firefox, Safari, or Edge
+* Internet Connection: Required for accessing the website.
 
 **Accessing the Website:**
 1-	Open Your Browser: Launch your preferred web browser
