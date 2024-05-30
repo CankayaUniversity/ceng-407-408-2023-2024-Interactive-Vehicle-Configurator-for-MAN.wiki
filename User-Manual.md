@@ -1,25 +1,26 @@
-Interactive Vehicle Configurator User Manuel
+******Interactive Vehicle Configurator User Manuel******
 
-Table Of Contents:
+****Table Of Contents:****
 
-1.	Introduction
-2.	Getting Started
-•	System Requirements
-•	Accessing the Website
-3.	Custom Configuring Your Bus
-4.	Admin Actions
+**1.	Introduction**
+**2.	Getting Started**
+       **• System Requirements**
+       **• Accessing the Website**
+
+**3.	Custom Configuring Your Bus**
+**4.	Admin Actions**
 
 
 
-1.	Introduction:
+****1.	Introduction:****
 Welcome to the Interactive Vehicle Configurator! This application enables you to design and customize buses to suit your specific needs and preferences. Our tool offers a wide range of customization options.
 
-2.	Getting Started:
-System Requirements
+****2.	Getting Started:****
+**System Requirements**
 •	Web Browser:  Latest version of Chrome, Firefox, Safari, or Edge
 •	Internet Connection: Required for accessing the website.
 
-Accessing the Website:
+**Accessing the Website:**
 1-	Open Your Browser: Launch your preferred web browser
 2-	Visit the Website: Go to www.manconfigurator.com.
 
@@ -51,7 +52,7 @@ Accessing the Website:
 *  For “Camera” hauptgruppe you can click the camera icons on the left to rotate them. 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/a574ef3f-b071-40a1-9ac4-f9cc2374c930)
 
-4. Admin Actions:
+**4. Admin Actions:**
 1. You can see all the options that are available to customers in the selectors.
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/48f298fa-f6da-463b-b6a3-3bc29a92387e)
 
@@ -75,7 +76,7 @@ Accessing the Website:
 
 
 
-5. Super Admin Actions:
+**5. Super Admin Actions:**
 You can see all the add/delete/edit requests that admins made. On every request you can see:
 1-	Operation of the request (add/delete/edit).
 2-	Name of the  “Hauptgruppe”,  “Gattung”, or “Wahlen”.
