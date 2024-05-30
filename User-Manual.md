@@ -4,7 +4,7 @@
 
 **1.	Introduction**
 **2.	Getting Started**
-**System Requirements**
+* **System Requirements**
 * **Accessing the Website**
 
 **3.	Custom Configuring Your Bus**
