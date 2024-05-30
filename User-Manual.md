@@ -4,8 +4,8 @@
 
 **1.	Introduction**
 **2.	Getting Started**
-* **•     System Requirements**
-* **•     Accessing the Website**
+* **    System Requirements**
+* **    Accessing the Website**
 
 
 
