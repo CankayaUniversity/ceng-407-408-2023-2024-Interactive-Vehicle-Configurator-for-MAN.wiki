@@ -55,6 +55,7 @@ Welcome to the Interactive Vehicle Configurator! This application enables you to
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/a574ef3f-b071-40a1-9ac4-f9cc2374c930)
 
 **4. Admin Actions:**
+
 4.1. You can see all the options that are available to customers in the selectors.
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/48f298fa-f6da-463b-b6a3-3bc29a92387e)
 
@@ -79,6 +80,7 @@ Welcome to the Interactive Vehicle Configurator! This application enables you to
 
 
 **5. Super Admin Actions:**
+
 You can see all the add/delete/edit requests that admins made. On every request you can see:
 5.1.	Operation of the request (add/delete/edit).
 5.2.	Name of the  “Hauptgruppe”,  “Gattung”, or “Wahlen”.
