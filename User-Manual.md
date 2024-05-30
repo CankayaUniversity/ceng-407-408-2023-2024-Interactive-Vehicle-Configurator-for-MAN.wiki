@@ -21,28 +21,29 @@ Welcome to the Interactive Vehicle Configurator! This application enables you to
 * Internet Connection: Required for accessing the website.
 
 **Accessing the Website:**
-1-	Open Your Browser: Launch your preferred web browser
-2-	Visit the Website: Go to www.manconfigurator.com.
+1. 	Open Your Browser: Launch your preferred web browser
+2. 	Visit the Website: Go to www.manconfigurator.com.
 
 
 3.	Custom Configuring Your Bus:
-1-	Select your bus 
+
+1. 	Select your bus 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/47349b46-c9cd-4ecc-91a9-b8ec530aaf06)
 
 
-2-	After you select your bus type you can see a sketch of the bus. Select “Wahlen” to continue
+2.	After you select your bus type you can see a sketch of the bus. Select “Wahlen” to continue
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/bc98f7a4-0eec-47f0-8e89-58d4c8aca2f7)
 
 
-3-  Select the component of the bus that you want to change by selecting it from “Hauptgruppe” 
+3.  Select the component of the bus that you want to change by selecting it from “Hauptgruppe” 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/5895e6c0-5c5f-4ea9-8be8-8b24ae85a9ef)
 
 
-4- After selecting your component select the area by selecting it from “Gattung” 
+4. After selecting your component select the area by selecting it from “Gattung” 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/0f89f257-190a-4c45-ae36-c9461ad1bb3c)
 
 
-5- And lastly you can select the change you want to by selecting it from “Wahlen”. On the left side you can see what is it you are changing by a 3D model. 
+5. And lastly you can select the change you want to by selecting it from “Wahlen”. On the left side you can see what is it you are changing by a 3D model. 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/88cd4352-fe25-4d27-aecc-ddbd6a8083c2)
 
 
