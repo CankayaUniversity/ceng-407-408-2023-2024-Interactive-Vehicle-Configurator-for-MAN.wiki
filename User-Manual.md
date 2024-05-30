@@ -47,7 +47,7 @@ Welcome to the Interactive Vehicle Configurator! This application enables you to
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/88cd4352-fe25-4d27-aecc-ddbd6a8083c2)
 
 
-6- You can click the export button on the bottom-right to reccieve tou selections. Then you can give it to your MAN representitive.
+6. You can click the export button on the bottom-right to reccieve tou selections. Then you can give it to your MAN representitive.
 
 *  There are some Hauptgruppe that doesn’t have a Gattung for varius reasons. For these “Gattung” selector will be disabled. You can select Wahlen directly.
 *  For “Camera” hauptgruppe you can click the camera icons on the left to rotate them. 
@@ -79,9 +79,9 @@ Welcome to the Interactive Vehicle Configurator! This application enables you to
 
 **5. Super Admin Actions:**
 You can see all the add/delete/edit requests that admins made. On every request you can see:
-1-	Operation of the request (add/delete/edit).
-2-	Name of the  “Hauptgruppe”,  “Gattung”, or “Wahlen”.
-3-	ID of the item if it is a delete or edit.
+1.	Operation of the request (add/delete/edit).
+2.	Name of the  “Hauptgruppe”,  “Gattung”, or “Wahlen”.
+3.	ID of the item if it is a delete or edit.
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/82281315/0538f32d-1549-4e0a-b843-9faba42105ff)
 
  
