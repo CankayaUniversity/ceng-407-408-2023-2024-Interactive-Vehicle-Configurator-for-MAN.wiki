@@ -15,6 +15,7 @@
 
 
 ****1.	Introduction:****
+
 Welcome to the Interactive Vehicle Configurator! This application enables you to design and customize buses to suit your specific needs and preferences. Our tool offers a wide range of customization options.
 
 ****2.	Getting Started:****
