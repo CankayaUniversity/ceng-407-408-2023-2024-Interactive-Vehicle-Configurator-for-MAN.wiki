@@ -1,4 +1,4 @@
-# Test Plan
+# Test Result
 ## 1.1. LOGIN Module
 The LOGIN module is designed to handle user authentication. It allows users to log in to the application using their credentials and ensures that only authorized users can access specific parts of the application. The module includes features like email and password validation, error handling for incorrect login attempts, and form resetting.
 ## 1.2. ADMIN Module
@@ -12,7 +12,7 @@ This module ensures that administrators can efficiently manage the hierarchical 
 The CUSTOMER module focuses on the user interaction part of the application. It includes functionalities for selecting vehicle types, viewing vehicle details, and managing customer-specific operations. The module ensures a user-friendly interface for customers to interact with the application and access the information they need.
 ## 1.4. SADMIN Module
 The SADMIN module is designed for super administrators, providing high-level control and management features. It includes capabilities for approving or denying data upload requests, managing user roles and permissions, and overseeing the overall application data and functionalities. This module ensures that super administrators have the tools necessary to maintain the integrity and efficiency of the application.
-# Test Result
+
 ## 2.1. Test Case TC001
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/assets/138588642/99f8e51a-590a-467e-b313-61a4954cf1d8)
 ## 2.2.Test Case TC002
