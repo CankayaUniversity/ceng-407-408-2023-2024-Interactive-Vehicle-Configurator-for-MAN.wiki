@@ -1,1 +1,1 @@
-[Project_Poster.pptx](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Interactive-Vehicle-Configurator-for-MAN/files/15500043/Project_Poster.pptx)
+[Project_Poster (1).pdf](https://github.com/user-attachments/files/15531279/Project_Poster.1.pdf)
